@@ -6,7 +6,6 @@ if (!process.env.VERCEL) {
 }
 const nextConfig: NextConfig = {
   reactCompiler: true,
-  eslint: { ignoreDuringBuilds: true },
   typescript: { ignoreBuildErrors: true },
   async headers() {
     return [
