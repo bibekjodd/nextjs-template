@@ -7,6 +7,7 @@ if (!process.env.VERCEL) {
 const nextConfig: NextConfig = {
   reactCompiler: true,
   typescript: { ignoreBuildErrors: true },
+  allowedDevOrigins: ['*.e2b.app'],
   async headers() {
     return [
       {
